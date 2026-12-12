@@ -4,6 +4,17 @@
   <p><strong>Antigravity × OpenAI Codex 双引擎本地工程协作插件与可视化驾驶舱</strong></p>
   <p>无 Git 隔离沙盒开发 · 逐文件差异审查与时光机回退 · 原生双引擎额度与成本遥测 · 零端口零凭据侵入</p>
   <p><code>v2.0.0</code> · MIT License · Antigravity 2.0+ · Python &gt;= 3.11 · Windows</p>
+  <p>
+    <strong>简体中文</strong> · <a href="README_EN.md">English</a>
+  </p>
+  <p>
+    <a href="#界面预览">界面预览</a> ·
+    <a href="#核心特性">核心特性</a> ·
+    <a href="#安装与快速上手">一键安装</a> ·
+    <a href="#日常对话协作用法">使用教程</a> ·
+    <a href="#mcp-工具与架构说明">架构说明</a> ·
+    <a href="#欢迎使用与参与共建">欢迎共建</a>
+  </p>
 </div>
 
 <p align="center">
@@ -252,6 +263,18 @@ cd ..
 
 ---
 
+## 欢迎使用与参与共建
+
+非常欢迎大家下载、体验并分享 **Codex Bridge**！
+
+如果你也在同时使用 **Google Antigravity** 与 **ChatGPT / Codex**，希望这套“**主控规划审查 + 隔离沙盒编码 + 双引擎实时额度驾驶舱**”的工作流能帮你把两个顶尖 AI 引擎的优势真正拧成一股绳，既省心又省额度。
+
+- **提需求与报 Bug**：遇到任何适配问题或有好玩的点子，欢迎直接在 [GitHub Issues](https://github.com/zhengchenghui/antigravity-codex-bridge/issues) 留言反馈。
+- **贡献代码（PR Welcome）**：欢迎提交 Pull Request（例如 macOS / Linux 跨平台适配、更多自检预设、UI 主题扩展等）。
+- **点亮 Star 支持**：如果这个插件对你的日常开发有帮助，欢迎右上角点一颗 **Star** 支持项目持续迭代！
+
+---
+
 ## 开源许可
 
-本项目采用 [MIT License](LICENSE) 开源许可证。
+本项目采用 [MIT License](LICENSE) 开源许可证，欢迎自由使用、修改与分发。

@@ -61,3 +61,13 @@ powershell -NoProfile -ExecutionPolicy Bypass -File .\install.ps1
    - 告知已安装版本号（`v2.0.0`）与安装路径；
    - 若是在 Antigravity 客户端内，向用户提供一键管理链接：`[Codex Bridge](customization://codex-bridge)`，提示用户在插件页确认开关处于开启状态（若刚首次安装，开关一次或新开对话即可立即在左侧栏看到 **Codex Bridge** 控制台）；
    - 附上 1~2 句立即可用的体验指令（例如：*“现在你可以直接对我说：用 codex-bridge 的只读模式帮我检查一下当前项目的代码结构”*）。
+
+---
+
+## English Agent Quick Reference (`INSTALL_AGENT.md`)
+
+When an English-speaking user asks you to install **Codex Bridge** automatically:
+1. **Pre-check**: Confirm Windows + Python `>= 3.11` (`python --version`), and check `codex --version` / `codex login status` (continue installation even if not yet logged in, and remind the user to run `codex login` at the end if needed).
+2. **Clone / Pull**: Clone `https://github.com/zhengchenghui/antigravity-codex-bridge.git` into `$HOME\.gemini\antigravity\sources\antigravity-codex-bridge` (unless already inside the repository root).
+3. **Install**: Run `powershell -NoProfile -ExecutionPolicy Bypass -File .\install.ps1` without modifying any other user plugins, credentials, or active sessions.
+4. **Verify & Report**: Confirm `$HOME\.gemini\config\plugins\codex-bridge\plugin.json` and `mcp_config.json` exist, run `.\.venv\Scripts\python.exe -m unittest tests/test_antigravity_quota.py -v`, and share `[Codex Bridge](customization://codex-bridge)` along with 1–2 starter prompts.
