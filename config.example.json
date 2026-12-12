@@ -1,0 +1,44 @@
+{
+  "codex_exe": "codex.exe",
+  "codex_extra_args": [
+    "-c",
+    "model_reasoning_effort=\"medium\""
+  ],
+  "default_wait_seconds": 45,
+  "max_wait_seconds": 55,
+  "default_job_timeout_seconds": 300,
+  "max_result_bytes": 32768,
+  "projects": {
+    "demo_project": {
+      "root_dir": "C:\\Projects\\my-app",
+      "ignore_patterns": [
+        "node_modules",
+        ".venv",
+        "__pycache__",
+        ".git",
+        ".env",
+        ".env.*",
+        "*.pem",
+        "*.key",
+        "dist",
+        "build"
+      ],
+      "prep_commands": [],
+      "required_checks": [
+        "unit"
+      ],
+      "checks": {
+        "unit": {
+          "argv": [
+            "python",
+            "-m",
+            "unittest",
+            "discover",
+            "-v"
+          ],
+          "timeout_seconds": 60
+        }
+      }
+    }
+  }
+}

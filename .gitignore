@@ -1,0 +1,22 @@
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Node / UI build deps (ui_dist/app.html is tracked for zero-Node out-of-the-box install)
+ui/node_modules/
+
+# Local environment & OS artifacts
+.env
+.env.*
+*.log
+.DS_Store
+Thumbs.db

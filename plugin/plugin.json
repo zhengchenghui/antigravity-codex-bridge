@@ -1,0 +1,12 @@
+{
+  "name": "codex-bridge",
+  "displayName": "Codex Bridge (Antigravity × Codex)",
+  "version": "2.0.0",
+  "logo": "assets/logo.svg",
+  "description": "Local stdio MCP bridge orchestrating Codex CLI in isolated no-Git sandboxes or zero-copy read-only mode, with live step telemetry, standalone dual-engine quota & analytics, diff review, safe apply, and one-click rollback.",
+  "suggestedPrompts": [
+    "使用 codex-bridge 对当前工作区派发一个开发任务，完成后给我看差异和自检结果",
+    "用 codex-bridge 的只读分析模式帮我排查当前项目的潜在性能瓶颈或架构问题",
+    "针对上一轮审查或自检结果，通过 codex-bridge 续轮修复并重新验收；或安全回写 / 回退到上一步"
+  ]
+}
