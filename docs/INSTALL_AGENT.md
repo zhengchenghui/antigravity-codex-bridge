@@ -25,7 +25,7 @@
   if (Test-Path (Join-Path $SrcDir ".git")) {
       git -C $SrcDir pull --ff-only
   } else {
-      git clone https://github.com/zhongchenghui/antigravity-codex-bridge.git $SrcDir
+      git clone https://github.com/zhengchenghui/antigravity-codex-bridge.git $SrcDir
   }
   ```
 

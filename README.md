@@ -83,7 +83,7 @@
 你完全不需要自己敲任何命令——直接**复制下面整段话**，粘贴发送给 **Antigravity**（或 Claude Code / Codex / Cursor 等支持执行本地终端命令的 AI 助手），AI 就会自动帮你拉取源码、配好虚拟环境、注册好插件并完成自检：
 
 ```text
-请帮我自动安装并配置好 Codex Bridge 插件：https://github.com/zhongchenghui/antigravity-codex-bridge
+请帮我自动安装并配置好 Codex Bridge 插件：https://github.com/zhengchenghui/antigravity-codex-bridge
 请按以下步骤执行：
 1. 先克隆或拉取该仓库到本机固定目录（例如 ~/.gemini/antigravity/sources/antigravity-codex-bridge），然后仔细阅读仓库内的 README.md 与 docs/INSTALL_AGENT.md；
 2. 严格按照 docs/INSTALL_AGENT.md 的规范运行项目自带的 install.ps1 完成虚拟环境创建与 Antigravity 插件注册，保留我现有的其他插件、账号配置与聊天记录，不要强制关闭当前客户端；
@@ -115,7 +115,7 @@
 如果你习惯自己运行终端命令，在 PowerShell 中执行以下三行即可：
 
 ```powershell
-git clone https://github.com/zhongchenghui/antigravity-codex-bridge.git
+git clone https://github.com/zhengchenghui/antigravity-codex-bridge.git
 cd antigravity-codex-bridge
 powershell -NoProfile -ExecutionPolicy Bypass -File .\install.ps1
 ```

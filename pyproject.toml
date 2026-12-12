@@ -18,9 +18,9 @@ ag-codex-bridge = "ag_codex_bridge.server:main"
 ag-codex-apply = "ag_codex_bridge.cli_apply:main"
 
 [project.urls]
-Homepage = "https://github.com/zhongchenghui/antigravity-codex-bridge"
-Repository = "https://github.com/zhongchenghui/antigravity-codex-bridge"
-Issues = "https://github.com/zhongchenghui/antigravity-codex-bridge/issues"
+Homepage = "https://github.com/zhengchenghui/antigravity-codex-bridge"
+Repository = "https://github.com/zhengchenghui/antigravity-codex-bridge"
+Issues = "https://github.com/zhengchenghui/antigravity-codex-bridge/issues"
 
 [tool.setuptools.packages.find]
 where = ["src"]
